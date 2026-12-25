@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ЛюбиМаг, Малаховка – цветы круглые сутки</title>
+<meta name="description" content="Магазин цветов в Малаховке, Касимовское шоссе, 2А. Букеты, корзины и цветы в коробках. Открыто круглосуточно, есть доставка и самовывоз.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ЛюбиМаг: цветы в Малаховке круглые сутки">
+<meta property="og:image" content="assets/zapor.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232b3fa8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@600;700&family=Commissioner:wght@400..700&display=swap">
+<style>
+:root { --v-canvas: #e1e5f4; --v-surface: #f5f6fc; --v-ink: #151e47; --v-ink-soft: #485178; --v-accent: #2b3fa8; --v-accent-ink: #ffffff; --v-font-display: "Montserrat Alternates", "Segoe UI", sans-serif; --v-font-text: "Commissioner", "Segoe UI", sans-serif; --pink: #ff9dbb; --gut: clamp(18px, 4.5vw, 68px); }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--v-canvas); color: var(--v-ink); font: 400 1.1rem/1.55 var(--v-font-text); }
+img { display: block; width: 100%; height: auto; }
+h1, h2, p, figure, blockquote, dl, dd, fieldset { margin: 0; }
+h1, h2 { font-family: var(--v-font-display); font-weight: 700; letter-spacing: -.03em; text-wrap: balance; }
+h1 { font-size: clamp(2.3rem, 5.1vw, 4.9rem); line-height: 1.03; }
+h2 { font-size: clamp(1.8rem, 3.6vw, 3.2rem); line-height: 1.1; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--v-accent); outline-offset: 3px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 12px 28px; border-radius: 16px; background: var(--v-accent); color: var(--v-accent-ink); font-weight: 700; text-decoration: none; text-align: center; }
+.btn.ghost { background: transparent; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
+.acts { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* первый экран: ночная витрина целиком, заголовок в небе, действие на асфальте */
+.hero { position: relative; min-height: 100svh; display: grid; grid-template-rows: auto 1fr auto; color: #fff; background: #0d1230; isolation: isolate; }
+.hero picture { position: absolute; inset: 0; z-index: -1; }
+.hero picture img { height: 100%; object-fit: cover; object-position: 0 20%; }
+.hero picture::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(8 11 32 / .62) 0, rgb(8 11 32 / 0) 46%), linear-gradient(0deg, rgb(8 11 32 / .86) 0, rgb(8 11 32 / 0) 42%); }
+.bar { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px var(--gut); font-weight: 600; }
+.logo { font: 700 1.6rem/1 var(--v-font-text); letter-spacing: -.02em; text-decoration: none; color: var(--pink); }
+.hero h1 { padding: clamp(8px, 2vh, 24px) var(--gut) 0; max-width: 13.5em; }
+.hero .go { padding: 0 var(--gut) clamp(28px, 5vh, 56px); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 22px 48px; }
+.hero .go p { max-width: 35em; font-size: 1.18rem; }
+.hero .btn:not(.ghost) { background: var(--pink); color: #151e47; }
+.hero :focus-visible { outline-color: #fff; }
+
+/* выбор коробки: цвет коробки заливает весь раздел */
+.box { --b: #ff9dbb; --f: #151e47; background: var(--b); color: var(--f); transition: background-color .45s, color .3s; display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); }
+.box__t { padding: clamp(56px, 7vw, 108px) var(--gut) clamp(56px, 7vw, 108px) clamp(28px, 5vw, 84px); display: grid; gap: 30px; align-content: center; }
+.box fieldset { border: 0; padding: 0; min-width: 0; } .box legend { padding: 0; font-weight: 700; margin-bottom: 12px; }
+.lids { display: flex; flex-wrap: wrap; gap: 14px; }
+.lid { all: unset; box-sizing: border-box; cursor: pointer; width: 74px; display: grid; justify-items: center; gap: 8px; font-size: 1rem; line-height: 1.2; }
+.lid i { width: 58px; height: 62px; border-radius: 5px 5px 14px 14px; background: linear-gradient(rgb(21 30 71 / .2), rgb(21 30 71 / .2)) 0 14px / 100% 2px no-repeat var(--c); box-shadow: 0 0 0 2px #fff; }
+.lid[aria-checked=true] i { box-shadow: 0 0 0 3px #fff, 0 0 0 7px var(--v-ink); } .lid[aria-checked=true] { font-weight: 700; }
+.why { display: flex; flex-wrap: wrap; gap: 10px; }
+.chip { all: unset; box-sizing: border-box; cursor: pointer; min-height: 46px; padding: 9px 18px; border-radius: 12px; box-shadow: inset 0 0 0 2px currentColor; font-weight: 600; }
+.chip[aria-checked=true] { background: var(--f); color: var(--b); }
+.lid:focus-visible, .chip:focus-visible, .box .btn:focus-visible { outline: 3px solid var(--f); outline-offset: 6px; }
+.box output { display: block; max-width: 34em; padding: 18px 22px; border-radius: 4px 20px 20px 20px; background: #fff; color: var(--v-ink); }
+.box .btn { background: var(--v-ink); color: #fff; justify-self: start; }
+.stage { position: relative; min-height: 680px; overflow: hidden; background: #a3a09d; }
+.stage img { position: absolute; inset: 0; height: 100%; object-fit: cover; object-position: 50% 40%; opacity: 0; transition: opacity .45s; } .stage img.on { opacity: 1; }
+
+.hands { padding: clamp(64px, 8vw, 120px) 0 0; display: grid; gap: clamp(28px, 4vw, 52px); }
+.hands .head { padding: 0 var(--gut); display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 16px clamp(28px, 5vw, 84px); align-items: end; }
+.hands .strip { display: grid; grid-template-columns: 1.25fr 1fr 1.25fr 1fr; align-items: end; gap: clamp(10px, 1.4vw, 22px); padding: 0 var(--gut); }
+.strip figure { display: grid; gap: 10px; } .strip img { aspect-ratio: 1 / 1.05; object-fit: cover; border-radius: 22px; } .strip figure:nth-child(even) img { aspect-ratio: 1 / 1.32; }
+
+.cut { margin-top: clamp(64px, 8vw, 120px); background: var(--v-ink); color: #fff; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.cut img { height: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+.cut > div { grid-column: span 2; padding: clamp(32px, 4vw, 64px) var(--gut); display: grid; gap: 16px; align-content: center; }
+.cut p { max-width: 32em; }
+
+.says { padding: clamp(64px, 8vw, 120px) var(--gut); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 36px clamp(28px, 6vw, 100px); }
+.says .head { display: grid; gap: 14px; align-content: start; } .says .head p { color: var(--v-ink-soft); } .says .head a { color: var(--v-accent); }
+.q { display: grid; gap: 8px; padding-bottom: 30px; } .q + .q { padding-top: 30px; border-top: 2px solid #c3cae6; } .q:last-child { padding-bottom: 0; }
+.q.big blockquote { font: 600 clamp(1.3rem, 2.1vw, 1.8rem)/1.35 var(--v-font-display); letter-spacing: -.02em; } .q figcaption { color: var(--v-ink-soft); }
+
+.come { background: var(--v-surface); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
+.come > img { height: 100%; object-fit: cover; min-height: 520px; }
+.come > div { padding: clamp(56px, 7vw, 104px) clamp(28px, 5vw, 84px) clamp(56px, 7vw, 104px) var(--gut); display: grid; gap: 28px; align-content: center; }
+.come dl { display: grid; gap: 16px; } .come dt { color: var(--v-ink-soft); } .come dd { font-size: 1.18rem; font-weight: 600; }
+footer { padding: 26px var(--gut); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; color: var(--v-ink-soft); }
+.dock { display: none; }
+
+@media (max-width: 860px) {
+  .bar p { display: none; }
+  .hero { min-height: 0; grid-template-rows: auto auto auto auto; }
+  .hero picture { position: static; z-index: 0; order: 3; } .hero picture::after { content: none; } .hero picture img { height: auto; aspect-ratio: 1 / 1; object-position: 30% 50%; }
+  .bar { order: 1; padding-bottom: 12px; } .hero h1 { order: 2; padding: 6px var(--gut) 22px; } .hero .go { order: 4; padding: 22px var(--gut) 34px; } .hero .go .acts { display: none; }
+  .box, .hands .head, .says, .come { grid-template-columns: minmax(0, 1fr); }
+  .stage { min-height: 0; aspect-ratio: 1 / 1.1; } .box__t { padding: 40px var(--gut) 56px; } .box .btn { justify-self: stretch; }
+  .lids { gap: 10px 4px; justify-content: space-between; } .lid { width: 62px; font-size: .95rem; } .lid i { width: 48px; height: 54px; }
+  .hands .strip { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; row-gap: 22px; } .strip img, .strip figure:nth-child(even) img { aspect-ratio: 1 / 1.2; border-radius: 16px; }
+  .cut { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cut > div { padding: 52px var(--gut); }
+  .come > img { min-height: 0; aspect-ratio: 4 / 3; } .come > div { padding: 48px var(--gut) 56px; }
+  footer { padding-bottom: 110px; }
+  .dock { position: fixed; z-index: 5; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: 1.6fr 1fr; gap: 8px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: var(--v-surface); box-shadow: 0 -1px 0 #c3cae6; }
+  .dock .btn { padding: 10px 8px; min-height: 52px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <picture><source media="(max-width: 860px)" srcset="assets/zapor.webp"><img src="assets/hero.webp" alt="Магазин «ЛюбиМаг» ночью: светящаяся витрина с цветами и синий «Запорожец» с неоновой надписью «Цветы тут»" width="1800" height="1350"></picture>
+  <div class="bar"><a class="logo" href="#top">ЛюбиМаг</a><p>Малаховка, Касимовское шоссе, 2А</p></div>
+  <h1>Цветы в&nbsp;Малаховке круглые сутки</h1>
+  <div class="go">
+    <p>Ищите синий «Запорожец» с&nbsp;неоновой надписью «Цветы тут». За ним – витрина с&nbsp;букетами, корзинами и&nbsp;цветами в&nbsp;коробках.</p>
+    <div class="acts"><a class="btn" data-wa href="https://wa.me/79933556910" target="_blank" rel="noopener">Написать в WhatsApp</a><a class="btn ghost" href="tel:+79933556910">Позвонить</a></div>
+  </div>
+</header>
+
+<main>
+  <section class="box" id="korobka" data-box>
+    <div class="stage" data-stage></div>
+    <div class="box__t">
+      <h2>Для цветов не&nbsp;нужен повод</h2>
+      <p>Так написано неоном на витрине. Выберите коробку, и сообщение магазину соберётся само.</p>
+      <fieldset><legend id="l1">Цвет коробки</legend><div class="lids" role="radiogroup" aria-labelledby="l1" data-lids></div></fieldset>
+      <fieldset><legend id="l2">Повод</legend><div class="why" role="radiogroup" aria-labelledby="l2" data-why></div></fieldset>
+      <output data-out aria-live="polite"></output>
+      <a class="btn" data-ask href="https://wa.me/79933556910" target="_blank" rel="noopener">Отправить в WhatsApp</a>
+    </div>
+  </section>
+
+  <section class="hands">
+    <div class="head"><h2>В&nbsp;бумаге или в&nbsp;корзине</h2><p>Эти букеты собрали в магазине. Понравился похожий – пришлите снимок экрана в WhatsApp.</p></div>
+    <div class="strip">
+      <figure><img src="assets/b1.webp" alt="Большой букет из бордовых и кремовых роз в крафтовой бумаге" loading="lazy" width="720" height="680"><figcaption>Бордовые и кремовые розы</figcaption></figure>
+      <figure><img src="assets/b4.webp" alt="Белая корзина с мелкой ромашкой" loading="lazy" width="540" height="720"><figcaption>Корзина ромашек</figcaption></figure>
+      <figure><img src="assets/b2.webp" alt="Букет с белыми хризантемами и эвкалиптом в розовой бумаге" loading="lazy" width="720" height="631"><figcaption>Хризантемы с эвкалиптом</figcaption></figure>
+      <figure><img src="assets/b3.webp" alt="Букет белых хризантем в крафтовой бумаге" loading="lazy" width="720" height="617"><figcaption>Белые хризантемы</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="cut">
+    <img src="assets/s5.webp" alt="Коралловые кустовые розы" loading="lazy" width="540" height="720">
+    <img src="assets/s1.webp" alt="Мелкая ромашка" loading="lazy" width="720" height="540">
+    <div><h2>Соберут из того, что&nbsp;вам нравится</h2><p>Кустовые розы, ромашка, ирисы, тюльпаны, статица, маттиола. Набор меняется по сезону, поэтому спросите, что стоит на витрине сейчас.</p></div>
+    <img src="assets/s2.webp" alt="Синие ирисы" loading="lazy" width="720" height="540">
+    <img src="assets/s3.webp" alt="Розовые махровые тюльпаны" loading="lazy" width="720" height="540">
+    <img src="assets/s4.webp" alt="Фиолетовая статица" loading="lazy" width="720" height="540">
+    <img src="assets/s6.webp" alt="Белая и сиреневая маттиола" loading="lazy" width="540" height="720">
+  </section>
+
+  <section class="says">
+    <div class="head"><h2>4,9 на&nbsp;Яндекс Картах</h2><p>46 оценок и 38 отзывов. <a href="https://yandex.ru/maps/org/lubimag/229886235156/reviews/" target="_blank" rel="noopener">Читать все</a></p></div>
+    <div>
+      <figure class="q big"><blockquote>«Много лет хожу в это место за цветами, ходили когда еще был большой длинный магазин, сейчас его снесли, и они открылись рядом, небольшой магазин, но очень большой асортимент»</blockquote><figcaption>Олеся М., 1 апреля 2025</figcaption></figure>
+      <figure class="q"><blockquote>«Благодарю! Отличный магазин,ассортимент на высоте,флористы суперпрофи ! День влюбленных с его шикарным букетом запомнится❤️»</blockquote><figcaption>Рита, 14 февраля</figcaption></figure>
+      <figure class="q"><blockquote>«Прекрасные флористы, которые слышат и составляют букеты именно так, как просишь!!!»</blockquote><figcaption>Ирина О., 1 апреля 2025</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="come">
+    <div><h2>Приезжайте хоть ночью</h2>
+      <dl><div><dt>Адрес</dt><dd>Малаховка, Касимовское шоссе, 2А</dd></div><div><dt>Часы работы</dt><dd>Круглосуточно, каждый день</dd></div><div><dt>Телефон и WhatsApp</dt><dd><a href="tel:+79933556910">+7 (993) 355-69-10</a></dd></div><div><dt>Telegram</dt><dd><a href="https://t.me/LubiiMag" target="_blank" rel="noopener">@LubiiMag</a></dd></div><div><dt>Удобства</dt><dd>Парковка, доставка и самовывоз, оплата картой и наличными. Можно с собакой.</dd></div></dl>
+      <div class="acts"><a class="btn" data-wa href="https://wa.me/79933556910" target="_blank" rel="noopener">Написать в WhatsApp</a><a class="btn ghost" href="https://yandex.ru/maps/org/lubimag/229886235156/" target="_blank" rel="noopener">Построить маршрут</a></div></div>
+    <img src="assets/neon.webp" alt="Вход в магазин: ёлка с синими шарами и неоновая надпись «Для цветов не нужен повод»" loading="lazy" width="1100" height="825">
+  </section>
+</main>
+<footer><span>ЛюбиМаг, Малаховка</span><span>Букеты, корзины, цветы в коробках</span></footer>
+<nav class="dock" aria-label="Быстрая связь"><a class="btn" data-wa href="https://wa.me/79933556910" target="_blank" rel="noopener">Написать в WhatsApp</a><a class="btn ghost" href="tel:+79933556910">Позвонить</a></nav>
+<script>
+(function () {
+  var wa = 'https://wa.me/79933556910?text=', $ = function (s) { return document.querySelector(s); };
+  document.querySelectorAll('[data-wa]').forEach(function (a) { a.href = wa + encodeURIComponent('Здравствуйте! Хочу заказать цветы.'); });
+  var B = [
+    ['Розовая', 'розовой', 'c1', '#ff9dbb', '#151e47', 'Розовая коробка LUBIMAG с альстромерией и эвкалиптом'],
+    ['Жёлтая', 'жёлтой', 'c2', '#f2df4a', '#151e47', 'Жёлтая коробка LUBIMAG с альстромерией и гиацинтами'],
+    ['Зелёная', 'зелёной', 'c3', '#256a45', '#ffffff', 'Зелёная коробка LUBIMAG с красными розами и хризантемами'],
+    ['Голубая', 'голубой', 'c4', '#9fb0ee', '#151e47', 'Голубая коробка LUBIMAG с жёлтыми хризантемами'],
+    ['Бежевая', 'бежевой', 'c5', '#cfa98d', '#151e47', 'Бежевая коробка LUBIMAG с кустовыми розами и ранункулюсом']];
+  var W = [['Без повода', 'без повода'], ['День рождения', 'день рождения'], ['Новый год', 'Новый год'], ['Хочу извиниться', 'хочу извиниться']];
+  var box = $('[data-box]'), st = $('[data-stage]'), out = $('[data-out]'), ask = $('[data-ask]'), b = 0, w = 0;
+  function group(el, n, make, set) {
+    for (var i = 0; i < n; i++) (function (i) {
+      var x = make(i); x.type = 'button'; x.setAttribute('role', 'radio'); x.addEventListener('click', function () { set(i); upd(); });
+      x.addEventListener('keydown', function (e) {
+        var d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]; if (!d) return;
+        e.preventDefault(); var j = (i + d + n) % n; set(j); upd(); el.children[j].focus();
+      }); el.appendChild(x);
+    })(i);
+  }
+  group($('[data-lids]'), B.length, function (i) { var x = document.createElement('button'); x.className = 'lid'; x.innerHTML = '<i style="--c:' + B[i][3] + '"></i>' + B[i][0]; return x; }, function (i) { b = i; });
+  group($('[data-why]'), W.length, function (i) { var x = document.createElement('button'); x.className = 'chip'; x.textContent = W[i][0]; return x; }, function (i) { w = i; });
+  B.forEach(function (x) { var m = new Image(); m.src = 'assets/' + x[2] + '.webp'; m.alt = x[5]; st.appendChild(m); });
+  function mark(s, k) { document.querySelectorAll(s).forEach(function (e, i) { e.setAttribute('aria-checked', String(i === k)); e.tabIndex = i === k ? 0 : -1; }); }
+  function upd() {
+    var t = 'Здравствуйте! Хочу цветы в ' + B[b][1] + ' коробке. Повод: ' + W[w][1] + '. Что можете собрать и сколько это стоит?';
+    mark('.lid', b); mark('.chip', w);
+    st.querySelectorAll('img').forEach(function (m, i) { m.classList.toggle('on', i === b); m.setAttribute('aria-hidden', String(i !== b)); });
+    box.style.setProperty('--b', B[b][3]); box.style.setProperty('--f', B[b][4]);
+    out.textContent = t; ask.href = wa + encodeURIComponent(t);
+  }
+  upd();
+})();
+</script>
+</body>
+</html>
